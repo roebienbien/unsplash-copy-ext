@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Copy Unsplash Photo ID",
+  "version": "1.0",
+  "description": "Copies the Unsplash photo ID from the current tab URL.",
+  "permissions": ["tabs", "clipboardWrite", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icon.png"
+    }
+  }
+}
+
